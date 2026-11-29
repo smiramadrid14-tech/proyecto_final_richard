@@ -1,0 +1,278 @@
+
+.h1-principal {
+    color: white;
+}
+
+body {
+    background-color: white;
+    color: black;
+}
+
+.titulo {
+    background-color: rgb(17, 145, 204);
+    display: flex;
+    justify-content: center;
+}
+
+header nav ul {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    background-color: rgb(6, 64, 255);
+    margin: 0px;
+    gap: 30px;
+    list-style: none;
+    padding: 5px;
+    height: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+/* PRODUCTOS */
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    position: relative;
+}
+
+.producto {
+    display: flex;
+    flex-direction: column;
+    height: 300px;
+    width: 200px;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+.contenedor img {
+    height: 100px;
+    width: 150px;
+    object-fit: cover;
+}
+
+section {
+    background-color: white;
+}
+
+.precio-compra {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 5px;
+    margin-top: auto;
+}
+
+.contenedor button {
+    background-color: yellow;
+    border-radius: 20px;
+}
+
+/* NOSOTROS */
+
+.bienvenidos {
+    background-color: white;
+    padding: 10px;
+}
+
+.elegirnos {
+    margin: 30px;
+    padding: 10px;
+    height: 150px;
+    width: auto;
+    box-shadow: 3px 3px 5px;
+    background-color: rgb(203, 228, 228);
+}
+
+.mision {
+    border: 1px solid black;
+    padding: 10px;
+    height: 200px;
+    width: 500px;
+    box-shadow: 3px 3px 5px;
+    border-radius: 25px;
+}
+
+.vision {
+    border: 1px solid black;
+    padding: 10px;
+    height: 200px;
+    width: 500px;
+    box-shadow: 3px 3px 5px;
+    border-radius: 25px;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+/* INICIO */
+
+.gymbro {
+    padding: 10px;
+    box-shadow: 3px 3px 5px;
+    margin: 20px;
+}
+
+.frase {
+    border: 1px solid black;
+    box-shadow: 3px 3px 5px;
+    height: 100px;
+    width: 800px;
+    padding: 10px;
+    border-radius: 20px;
+    margin: auto;
+}
+
+.frase p {
+    text-align: center;
+}
+
+.cont {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+/* CONTACTO */
+
+.informacion-contacto {
+    border: 1px solid black;
+    width: 300px;
+    margin: 70px;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 2px;
+}
+
+.formulario {
+    border: 1px solid black;
+    width: 300px;
+    margin: 70px;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 2px;
+}
+
+.botsu {
+    border-radius: 25px;
+    background-color: yellow;
+}
+
+/* MODO OSCURO */
+
+body.dark {
+    background-color: #121212;
+    color: white;
+}
+
+/* TÍTULOS Y SECCIONES */
+
+body.dark section,
+body.dark .bienvenidos {
+    background-color: #121212;
+    color: white;
+}
+
+body.dark section h1,
+body.dark section h2,
+body.dark section h3,
+body.dark section p,
+body.dark section label {
+    color: white;
+}
+
+/* ENCABEZADO */
+
+body.dark .titulo {
+    background-color: #1e1e1e;
+}
+
+body.dark header {
+    background-color: #252525;
+}
+
+body.dark header nav ul {
+    background-color: #252525;
+}
+
+body.dark a {
+    color: white;
+}
+
+/* PRODUCTOS */
+
+body.dark .producto {
+    background-color: #252525;
+    color: white;
+    border-color: #555;
+}
+
+/* NOSOTROS */
+
+body.dark .bienvenidos,
+body.dark .elegirnos,
+body.dark .mision,
+body.dark .vision {
+    background-color: #252525;
+    color: white;
+    border-color: #555;
+}
+
+/* INICIO */
+
+body.dark .gymbro {
+    background-color: #252525;
+    color: white;
+}
+
+body.dark .frase {
+    background-color: #1e1e1e;
+    color: white;
+    border-color: #555;
+}
+
+/* CONTACTO */
+
+body.dark .informacion-contacto,
+body.dark .formulario {
+    background-color: #252525;
+    color: white;
+    border-color: #555;
+}
+
+body.dark .informacion-contacto h2,
+body.dark .informacion-contacto h3,
+body.dark .informacion-contacto p,
+body.dark .formulario h2,
+body.dark .formulario h3,
+body.dark .formulario label {
+    color: white;
+}
+
+body.dark .formulario input,
+body.dark .formulario textarea {
+    background-color: #333;
+    color: white;
+    border: 1px solid #666;
+}
+
+body.dark .formulario input::placeholder,
+body.dark .formulario textarea::placeholder {
+    color: #ccc;
+}
+
+/* BOTONES */
+
+body.dark button {
+    background-color: #ffffff;
+    color: #121212;
+    cursor: pointer;
+}

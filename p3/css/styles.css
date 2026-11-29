@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #183f52;
+}
+
+h1 {
+    color: black;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2f7fa7;
+    padding: 16px 24px;
+}
+
+.logo {
+    color: #FFFFFF ;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a {
+    color: #ECEFF1;
+    text-decoration: none;
+}
+
+.fila {
+    display: flex;
+    gap: 16px;
+    padding: 24px;
+}
+
+.tarjeta {
+    flex: 1;
+    border: 1px solid #cFD8DC;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.tarjeta h2 {
+    margin-top: 0;
+}
+
+.pagina {
+    display: flex;
+    gap: 24px;
+    padding: 24px;
+}
+
+.sidebar {
+    flex: 0 0 240px;
+}
+
+.contenido {
+    flex: 1;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 16px;
+    padding: 24px;
+}
+.galeria img {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+}

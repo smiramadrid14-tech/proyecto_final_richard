@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos - Santiago Mira Madrid</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-oscuro: #0d1117;
+            --bg-tarjeta: #161b22;
+            --borde-sutil: #30363d;
+            --acento: #10b981;
+            --texto-blanco: #f0f6fc;
+            --texto-gris: #8b949e;
+        }
+
+        body {
+            background-color: var(--bg-oscuro) !important;
+            color: var(--texto-blanco) !important;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        header {
+            background-color: rgba(13, 17, 23, 0.95);
+            border-bottom: 1px solid var(--borde-sutil);
+        }
+
+        .tarjeta-proyecto {
+            background-color: var(--bg-tarjeta) !important;
+            border: 1px solid var(--borde-sutil) !important;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.25s ease, border-color 0.25s ease;
+        }
+
+        .tarjeta-proyecto:hover {
+            transform: translateY(-5px);
+            border-color: var(--acento) !important;
+        }
+
+        .tarjeta-proyecto img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            background-color: #090d16;
+            border-bottom: 1px solid var(--borde-sutil);
+        }
+
+        .tag-tech {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #34d399;
+            background-color: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+
+        .btn-blanco {
+            background-color: #ffffff !important;
+            color: #090d16 !important;
+            font-weight: 700 !important;
+            border: none !important;
+        }
+
+        .btn-blanco:hover {
+            background-color: #e2e8f0 !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="sticky-top py-3">
+        <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3" style="max-width: 1120px;">
+            <a href="index.html" class="text-decoration-none text-white fw-bold fs-4">SM</a>
+
+            <nav>
+                <ul class="list-unstyled d-flex align-items-center gap-4 mb-0">
+                    <li><a href="index.html#sobremi" class="text-decoration-none" style="color: #8b949e;">Sobre mí</a></li>
+                    <li><a href="proyectos.html" class="text-decoration-none fw-semibold" style="color: #10b981;">Proyectos</a></li>
+                    <li><a href="contacto.html" class="text-decoration-none" style="color: #8b949e;">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <a href="cv.pdf" download class="btn btn-blanco btn-sm px-3 py-2">Descargar CV</a>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container py-5" style="max-width: 1120px;">
+
+        <div class="mb-5">
+            <a href="index.html" class="text-decoration-none d-inline-block mb-3" style="color: #8b949e;">
+                ← Volver al inicio
+            </a>
+
+            <h1 class="display-5 fw-bold text-white">
+                Mis <span style="color: #10b981;">6 Proyectos</span>
+            </h1>
+        </div>
+
+        <!-- FILA CON LAS 6 TARJETAS -->
+        <div class="row g-4">
+
+            <!-- PROYECTO 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 tarjeta-proyecto">
+                    <img src="img/proyecto1.png" alt="Proyecto 1">
+                    <div class="card-body d-flex flex-column p-4">
+                        <h3 class="h5 fw-bold text-white">Proyecto 1</h3>
+                        <p class="small flex-grow-1" style="color: #8b949e;">
+                            Pagína con un boton Dark Mode
+                        </p>
+                        <div class="d-flex flex-wrap gap-2 mb-3">
+                            <span class="tag-tech">HTML</span>
+                            <span class="tag-tech">CSS</span>
+                            
+                        </div>
+                        <a href="p1/index.html" class="btn btn-blanco w-100 py-2">
+                            Ver proyecto
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROYECTO 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 tarjeta-proyecto">
+                    <img src="img/proyecto2.png" alt="Proyecto 2">
+                    <div class="card-body d-flex flex-column p-4">
+                        <h3 class="h5 fw-bold text-white">Proyecto 2</h3>
+                        <p class="small flex-grow-1" style="color: #8b949e;">
+                            Pagina creada mediante un wireframe
+                        </p>
+                        <div class="d-flex flex-wrap gap-2 mb-3">
+                            <span class="tag-tech">HTML</span>
+                            <span class="tag-tech">CSS</span>
+                         
+                        </div>
+                        <a href="p2/index.html" class="btn btn-blanco w-100 py-2">
+                            Ver proyecto
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROYECTO 3 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 tarjeta-proyecto">
+                    <img src="img/proyecto3.png" alt="Proyecto 3">
+                    <div class="card-body d-flex flex-column p-4">
+                        <h3 class="h5 fw-bold text-white">Proyecto 3</h3>
+                        <p class="small flex-grow-1" style="color: #8b949e;">
+                            Organización de imagenes
+                        </p>
+                        <div class="d-flex flex-wrap gap-2 mb-3">
+                            <span class="tag-tech">HTML</span>
+                            <span class="tag-tech">CSS</span>
+                            
+                        </div>
+                        <a href="p3/index.html" class="btn btn-blanco w-100 py-2">
+                            Ver proyecto
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROYECTO 4 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 tarjeta-proyecto">
+                    <img src="img/proyecto4.png" alt="Proyecto 4">
+                    <div class="card-body d-flex flex-column p-4">
+                        <h3 class="h5 fw-bold text-white">Proyecto 4</h3>
+                        <p class="small flex-grow-1" style="color: #8b949e;">
+                            Pagina desarrollada mediante un Prompt
+                        </p>
+                        <div class="d-flex flex-wrap gap-2 mb-3">
+                            <span class="tag-tech">HTML</span>
+                            <span class="tag-tech">CSS</span>
+                            <span class="tag-tech">JavaScript</span>
+                        </div>
+                        <a href="p4/index.html" class="btn btn-blanco w-100 py-2">
+                            Ver proyecto
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROYECTO 5 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 tarjeta-proyecto">
+                    <img src="img/proyecto5.png" alt="Proyecto 5">
+                    <div class="card-body d-flex flex-column p-4">
+                        <h3 class="h5 fw-bold text-white">Proyecto 5</h3>
+                        <p class="small flex-grow-1" style="color: #8b949e;">
+                            Pagína con organización de contenedores
+                        </p>
+                        <div class="d-flex flex-wrap gap-2 mb-3">
+                            <span class="tag-tech">HTML</span>
+                            <span class="tag-tech">CSS</span>
+                        </div>
+                        <a href="p5/index.html" class="btn btn-blanco w-100 py-2">
+                            Ver proyecto
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROYECTO 6 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 tarjeta-proyecto">
+                    <img src="img/proyecto6.png" alt="Proyecto 6">
+                    <div class="card-body d-flex flex-column p-4">
+                        <h3 class="h5 fw-bold text-white">Proyecto 6</h3>
+                        <p class="small flex-grow-1" style="color: #8b949e;">
+                            Pagína web mia
+                        </p>
+                        <div class="d-flex flex-wrap gap-2 mb-3">
+                            <span class="tag-tech">HTML</span>
+                            <span class="tag-tech">CSS</span>
+                        </div>
+                        <a href="p6/index.html" class="btn btn-blanco w-100 py-2">
+                            Ver proyecto
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

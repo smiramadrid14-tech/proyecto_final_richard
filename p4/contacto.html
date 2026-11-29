@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta con Nexora Digital para conversar sobre desarrollo web, automatización y consultoría.">
+  <meta name="theme-color" content="#101d35">
+  <title>Contacto | Nexora Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Nexora, ir al inicio"><span class="brand-mark">N</span>nexora<span>.</span></a>
+    <nav aria-label="Navegación principal">
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="clientes.html">Clientes</a></li>
+        <li><a href="contacto.html" class="active" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="contacto.html">Hablemos <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Inicio</a> / Contacto</div>
+    <span class="eyebrow" style="color:#8ee5df">Hablemos</span>
+    <h1>Cuéntanos qué tienes en mente.</h1>
+    <p>Una conversación puede ser el comienzo de una gran solución. Estamos listos para escucharte.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+
+    <div class="reveal">
+      <span class="eyebrow">Información de contacto</span>
+      <h2>Estamos a un mensaje de distancia.</h2>
+      <p style="margin-top:16px">Déjanos conocer tu idea y te orientaremos sobre los próximos pasos. Los datos que ves son de demostración y deben reemplazarse antes de publicar.</p>
+
+      <div class="contact-item">
+        <div class="icon-box">⌖</div>
+        <div>
+          <strong>Ubicación</strong>
+          <p>Medellín, Antioquia, Colombia</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="icon-box">☎</div>
+        <div>
+          <strong>Teléfono</strong>
+          <p>+57 (604) 300 0000 · Número de ejemplo</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="icon-box">✉</div>
+        <div>
+          <strong>Correo</strong>
+          <p>hola@nexora.example · Correo de ejemplo</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="icon-box">◷</div>
+        <div>
+          <strong>Horario de atención</strong>
+          <p>Lunes a viernes · 8:00 a. m. – 5:00 p. m.</p>
+        </div>
+      </div>
+
+      <div class="socials">
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Facebook">f</a>
+      </div>
+    </div>
+
+    <div class="form-card reveal">
+      <h3 style="margin-bottom:8px">Envíanos un mensaje</h3>
+      <p style="margin-bottom:25px;font-size:.92rem">Completa los campos y nos pondremos en contacto.</p>
+
+      <form id="contactForm">
+        <div class="form-grid">
+
+          <div class="form-group">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+          </div>
+
+          <div class="form-group">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="+57 300 000 0000">
+          </div>
+
+          <div class="form-group">
+            <label for="servicio">Servicio de interés</label>
+            <input type="text" id="servicio" name="servicio" placeholder="Desarrollo web, automatización...">
+          </div>
+
+          <div class="form-group full">
+            <label for="mensaje">Cuéntanos sobre tu proyecto</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Escribe aquí tu mensaje..." required></textarea>
+          </div>
+
+          <div class="form-group full">
+            <button class="btn btn-primary" type="submit">Enviar mensaje <span>↗</span></button>
+          </div>
+
+        </div>
+      </form>
+
+      <p class="form-message" role="status" aria-live="polite"></p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section section-soft">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="eyebrow">Dónde estamos</span>
+      <h2>Conectados desde Medellín.</h2>
+      <p>Ubicación de referencia para esta página de demostración.</p>
+    </div>
+
+    <iframe
+      class="map-frame"
+      src="https://www.google.com/maps?q=Medellin,Colombia&output=embed"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      title="Mapa de Medellín, Colombia">
+    </iframe>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="brand-mark">N</span>nexora<span>.</span></a>
+        <p>Ideas claras. Tecnología útil. Creamos soluciones digitales para que las empresas trabajen mejor y crezcan con confianza.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Facebook">f</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explora</h4>
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="productos.html">Productos</a>
+        <a href="clientes.html">Clientes</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Soluciones</h4>
+        <a href="productos.html">Desarrollo web</a>
+        <a href="productos.html">Automatización</a>
+        <a href="productos.html">Consultoría TI</a>
+        <a href="contacto.html">Solicitar asesoría</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <a href="mailto:hola@nexora.example">hola@nexora.example</a>
+        <a href="tel:+576043000000">+57 (604) 300 0000</a>
+        <a href="contacto.html">Medellín, Colombia</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Nexora Digital. Sitio demostrativo.</span>
+      <span>Diseñado para impulsar ideas.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
