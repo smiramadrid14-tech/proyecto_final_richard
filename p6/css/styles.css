@@ -1,0 +1,17 @@
+
+.volver-portafolio {
+    display: inline-block;
+    background-color: #303e4c;
+    color: white;
+    padding: 12px 20px;
+    margin: 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.volver-portafolio:hover {
+    background-color: #7890a5;
+    color: white;
+}

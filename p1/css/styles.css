@@ -1,29 +1,76 @@
 
-.h1-principal {
+
+.volver-portafolio {
+    display: inline-block;
+    background-color: #303e4c;
     color: white;
+    padding: 12px 20px;
+    margin: 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.volver-portafolio:hover {
+    background-color: #7890a5;
+    color: white;
+}
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    scroll-behavior: smooth;
 }
 
 body {
     background-color: white;
     color: black;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* TÍTULO PRINCIPAL */
+
+.h1-principal {
+    color: white;
 }
 
 .titulo {
     background-color: rgb(17, 145, 204);
     display: flex;
     justify-content: center;
+    padding: 10px;
+    text-align: center;
 }
+
+/* NAVEGACIÓN */
 
 header nav ul {
     display: flex;
-    justify-content: right;
+    justify-content: flex-end;
     align-items: center;
     background-color: rgb(6, 64, 255);
-    margin: 0px;
+    margin: 0;
     gap: 30px;
     list-style: none;
-    padding: 5px;
-    height: 35px;
+    padding: 5px 15px;
+    min-height: 35px;
+    flex-wrap: wrap;
 }
 
 nav a {
@@ -36,15 +83,19 @@ nav a {
 .contenedor {
     display: flex;
     justify-content: center;
+    align-items: stretch;
     gap: 50px;
     position: relative;
+    flex-wrap: wrap;
+    padding: 20px;
 }
 
 .producto {
     display: flex;
     flex-direction: column;
-    height: 300px;
+    min-height: 300px;
     width: 200px;
+    max-width: 100%;
     padding: 10px;
     border: 1px solid black;
 }
@@ -52,6 +103,7 @@ nav a {
 .contenedor img {
     height: 100px;
     width: 150px;
+    max-width: 100%;
     object-fit: cover;
 }
 
@@ -65,11 +117,14 @@ section {
     justify-content: flex-end;
     gap: 5px;
     margin-top: auto;
+    flex-wrap: wrap;
 }
 
 .contenedor button {
     background-color: yellow;
     border-radius: 20px;
+    padding: 7px 12px;
+    cursor: pointer;
 }
 
 /* NOSOTROS */
@@ -82,26 +137,19 @@ section {
 .elegirnos {
     margin: 30px;
     padding: 10px;
-    height: 150px;
+    min-height: 150px;
     width: auto;
     box-shadow: 3px 3px 5px;
     background-color: rgb(203, 228, 228);
 }
 
-.mision {
-    border: 1px solid black;
-    padding: 10px;
-    height: 200px;
-    width: 500px;
-    box-shadow: 3px 3px 5px;
-    border-radius: 25px;
-}
-
+.mision,
 .vision {
     border: 1px solid black;
     padding: 10px;
-    height: 200px;
+    min-height: 200px;
     width: 500px;
+    max-width: 100%;
     box-shadow: 3px 3px 5px;
     border-radius: 25px;
 }
@@ -109,8 +157,11 @@ section {
 .tarjetas {
     display: flex;
     justify-content: center;
+    align-items: stretch;
     gap: 40px;
     margin-top: 20px;
+    flex-wrap: wrap;
+    padding: 10px;
 }
 
 /* INICIO */
@@ -124,8 +175,9 @@ section {
 .frase {
     border: 1px solid black;
     box-shadow: 3px 3px 5px;
-    height: 100px;
+    min-height: 100px;
     width: 800px;
+    max-width: calc(100% - 30px);
     padding: 10px;
     border-radius: 20px;
     margin: auto;
@@ -139,22 +191,17 @@ section {
     display: flex;
     flex-direction: row;
     gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
 /* CONTACTO */
 
-.informacion-contacto {
-    border: 1px solid black;
-    width: 300px;
-    margin: 70px;
-    padding: 50px;
-    border-radius: 20px;
-    box-shadow: 2px 2px 2px;
-}
-
+.informacion-contacto,
 .formulario {
     border: 1px solid black;
     width: 300px;
+    max-width: 100%;
     margin: 70px;
     padding: 50px;
     border-radius: 20px;
@@ -164,6 +211,8 @@ section {
 .botsu {
     border-radius: 25px;
     background-color: yellow;
+    padding: 8px 15px;
+    cursor: pointer;
 }
 
 /* MODO OSCURO */
@@ -275,4 +324,143 @@ body.dark button {
     background-color: #ffffff;
     color: #121212;
     cursor: pointer;
+}
+
+/* ================================= */
+/* ADAPTACIÓN PARA TABLETS */
+/* ================================= */
+
+@media (max-width: 992px) {
+
+    .contenedor {
+        gap: 25px;
+    }
+
+    .tarjetas {
+        gap: 20px;
+    }
+
+    .mision,
+    .vision {
+        width: 45%;
+    }
+
+    .frase {
+        width: 90%;
+    }
+
+    .informacion-contacto,
+    .formulario {
+        margin: 20px;
+        padding: 25px;
+    }
+
+}
+
+/* ================================= */
+/* ADAPTACIÓN PARA CELULARES */
+/* ================================= */
+
+@media (max-width: 576px) {
+
+    /* NAVEGACIÓN */
+
+    header nav ul {
+        justify-content: center;
+        gap: 12px;
+        padding: 10px;
+        height: auto;
+    }
+
+    header nav ul li {
+        font-size: 13px;
+    }
+
+    /* TÍTULOS */
+
+    .h1-principal {
+        font-size: 24px;
+    }
+
+    .titulo h1 {
+        font-size: 23px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    /* PRODUCTOS */
+
+    .contenedor {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .producto {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    .contenedor img {
+        width: 100%;
+        height: 150px;
+    }
+
+    /* NOSOTROS */
+
+    .elegirnos {
+        margin: 15px;
+        height: auto;
+    }
+
+    .tarjetas {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .mision,
+    .vision {
+        width: 100%;
+        min-height: 180px;
+    }
+
+    /* INICIO */
+
+    .gymbro {
+        margin: 10px;
+    }
+
+    .frase {
+        width: 95%;
+        max-width: 95%;
+        min-height: 100px;
+        height: auto;
+    }
+
+    .cont {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* CONTACTO */
+
+    .informacion-contacto,
+    .formulario {
+        width: 90%;
+        max-width: 400px;
+        margin: 15px auto;
+        padding: 20px;
+    }
+
+    /* BOTONES */
+
+    button,
+    .botsu {
+        max-width: 100%;
+    }
+
 }

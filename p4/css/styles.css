@@ -1,4 +1,24 @@
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+.volver-portafolio {
+    display: inline-block;
+    background-color: #303e4c;
+    color: white;
+    padding: 12px 20px;
+    margin: 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.volver-portafolio:hover {
+    background-color: #7890a5;
+    color: white;
+}
+
+/* 1. VARIABLES */
 
 :root {
   --navy: #101d35;
@@ -15,6 +35,8 @@
   --shadow: 0 18px 55px rgba(20,39,72,.09);
 }
 
+/* 2. RESET GENERAL */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -24,6 +46,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
+  width: 100%;
 }
 
 body {
@@ -31,10 +54,13 @@ body {
   color: var(--ink);
   background: #fff;
   line-height: 1.65;
+  width: 100%;
+  overflow-x: hidden;
 }
 
 img {
   max-width: 100%;
+  height: auto;
   display: block;
 }
 
@@ -47,12 +73,15 @@ button,
 input,
 textarea {
   font: inherit;
+  max-width: 100%;
 }
 
 button,
 a {
   -webkit-tap-highlight-color: transparent;
 }
+
+/* 3. CONTENEDORES */
 
 .container {
   width: min(1160px, calc(100% - 40px));
@@ -86,6 +115,8 @@ a {
   background: var(--cyan);
 }
 
+/* 4. TÍTULOS */
+
 h1,
 h2,
 h3,
@@ -93,6 +124,7 @@ h4 {
   font-family: Manrope, sans-serif;
   line-height: 1.15;
   letter-spacing: -.035em;
+  overflow-wrap: break-word;
 }
 
 h1 {
@@ -111,6 +143,7 @@ h3 {
 
 p {
   color: var(--muted);
+  overflow-wrap: break-word;
 }
 
 .section-heading {
@@ -123,7 +156,7 @@ p {
   margin-top: 17px;
 }
 
-/* BOTONES */
+/* 5. BOTONES */
 
 .btn {
   display: inline-flex;
@@ -136,6 +169,7 @@ p {
   border: 1px solid transparent;
   transition: .25s ease;
   cursor: pointer;
+  max-width: 100%;
 }
 
 .btn-primary {
@@ -172,10 +206,10 @@ p {
   transform: translateY(-2px);
 }
 
-/* NAVEGACIÓN */
+/* 6. NAVEGACIÓN */
 
 .site-header {
-  height: 82px;
+  min-height: 82px;
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -185,10 +219,11 @@ p {
 }
 
 .nav-wrap {
-  height: 100%;
+  min-height: 82px;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 15px;
 }
 
 .brand {
@@ -254,7 +289,7 @@ p {
   cursor: pointer;
 }
 
-/* INICIO */
+/* 7. INICIO */
 
 .hero {
   position: relative;
@@ -311,6 +346,7 @@ p {
   margin-top: 38px;
   color: #b8c5d8;
   font-size: .86rem;
+  flex-wrap: wrap;
 }
 
 .avatar-stack {
@@ -336,6 +372,7 @@ p {
 
 .hero-visual {
   position: relative;
+  min-width: 0;
 }
 
 .hero-image {
@@ -380,7 +417,7 @@ p {
   background-size: 14px 14px;
 }
 
-/* MARCAS */
+/* 8. MARCAS */
 
 .trust-strip {
   padding: 27px 0;
@@ -413,17 +450,17 @@ p {
   font-size: 1.05rem;
 }
 
-/* TARJETAS Y GRILLAS */
+/* 9. TARJETAS Y GRILLAS */
 
 .grid-3 {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
 }
 
 .grid-4 {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
 }
 
@@ -433,6 +470,7 @@ p {
   border-radius: var(--radius);
   padding: 28px;
   transition: .28s ease;
+  min-width: 0;
 }
 
 .card:hover {
@@ -475,11 +513,11 @@ p {
   gap: 13px;
 }
 
-/* SECCIONES DE DOS COLUMNAS */
+/* 10. SECCIONES DE DOS COLUMNAS */
 
 .split {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
   gap: 70px;
 }
@@ -517,11 +555,11 @@ p {
   font-weight: 800;
 }
 
-/* ESTADÍSTICAS */
+/* 11. ESTADÍSTICAS */
 
 .stats {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 15px;
   margin-top: 42px;
 }
@@ -529,6 +567,7 @@ p {
 .stat {
   padding: 24px;
   border-left: 2px solid var(--cyan);
+  min-width: 0;
 }
 
 .stat strong {
@@ -542,7 +581,7 @@ p {
   font-size: .88rem;
 }
 
-/* PRODUCTOS */
+/* 12. PRODUCTOS */
 
 .product-card {
   padding: 0;
@@ -565,6 +604,7 @@ p {
   gap: 10px;
   align-items: center;
   margin-bottom: 12px;
+  flex-wrap: wrap;
 }
 
 .tag {
@@ -612,7 +652,7 @@ p {
   display: none;
 }
 
-/* TESTIMONIOS */
+/* 13. TESTIMONIOS */
 
 .quote-card {
   background: var(--navy);
@@ -662,7 +702,7 @@ p {
   color: #aab8ce;
 }
 
-/* ENCABEZADOS DE PÁGINAS */
+/* 14. ENCABEZADOS DE PÁGINAS */
 
 .page-hero {
   background: var(--navy);
@@ -710,7 +750,7 @@ p {
   color: var(--cyan);
 }
 
-/* NOSOTROS */
+/* 15. NOSOTROS */
 
 .value-card {
   text-align: center;
@@ -740,11 +780,11 @@ p {
   margin-top: 5px;
 }
 
-/* CLIENTES */
+/* 16. CLIENTES */
 
 .logo-cloud {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 14px;
 }
 
@@ -757,6 +797,8 @@ p {
   color: #8792a3;
   font: 800 1.05rem Manrope;
   background: #fff;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .case-card {
@@ -786,7 +828,7 @@ p {
   margin: 10px 0;
 }
 
-/* CONTACTO Y FORMULARIO */
+/* 17. CONTACTO Y FORMULARIO */
 
 .contact-grid {
   display: grid;
@@ -823,6 +865,7 @@ p {
   border: 1px solid var(--line);
   border-radius: 23px;
   box-shadow: var(--shadow);
+  min-width: 0;
 }
 
 .form-grid {
@@ -834,6 +877,7 @@ p {
 .form-group {
   display: grid;
   gap: 8px;
+  min-width: 0;
 }
 
 .form-group.full {
@@ -888,7 +932,7 @@ p {
   filter: grayscale(.15);
 }
 
-/* LLAMADO A LA ACCIÓN */
+/* 18. LLAMADO A LA ACCIÓN */
 
 .cta-band {
   background: linear-gradient(120deg, #1b3153, #101d35);
@@ -911,7 +955,7 @@ p {
   margin-top: 12px;
 }
 
-/* PIE DE PÁGINA */
+/* 19. PIE DE PÁGINA */
 
 .site-footer {
   background: #0b1629;
@@ -980,7 +1024,7 @@ p {
   font-size: .82rem;
 }
 
-/* ANIMACIONES */
+/* 20. ANIMACIONES */
 
 .reveal {
   opacity: 0;
@@ -997,9 +1041,12 @@ p {
   display: none;
 }
 
-/* TABLET */
+/* ================================== */
+/* 21. ADAPTACIÓN PARA TABLETS */
+/* ================================== */
 
 @media (max-width: 950px) {
+
   .nav-links {
     gap: 18px;
   }
@@ -1013,7 +1060,7 @@ p {
   }
 
   .grid-4 {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .footer-grid {
@@ -1023,21 +1070,40 @@ p {
   .footer-brand {
     grid-column: 1 / -1;
   }
+
+  .logo-cloud {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
 }
 
-/* CELULARES */
+/* ================================== */
+/* 22. ADAPTACIÓN PARA CELULARES */
+/* ================================== */
 
 @media (max-width: 720px) {
+
   .container {
-    width: min(100% - 32px, 560px);
+    width: calc(100% - 32px);
   }
 
   .section {
     padding: 72px 0;
   }
 
+  /* NAVEGACIÓN */
+
   .site-header {
-    height: 72px;
+    height: auto;
+    min-height: 72px;
+  }
+
+  .nav-wrap {
+    min-height: 72px;
   }
 
   .menu-toggle {
@@ -1073,6 +1139,8 @@ p {
     padding: 13px 4px;
   }
 
+  /* INICIO */
+
   .hero {
     padding: 76px 0 85px;
   }
@@ -1080,7 +1148,7 @@ p {
   .hero-grid,
   .split,
   .contact-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero-grid {
@@ -1100,17 +1168,23 @@ p {
     right: 0;
   }
 
+  /* TARJETAS */
+
   .grid-3 {
     grid-template-columns: 1fr;
   }
 
   .grid-4 {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  /* ESTADÍSTICAS */
+
   .stats {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  /* SECCIONES */
 
   .split {
     gap: 35px;
@@ -1120,9 +1194,13 @@ p {
     height: 330px;
   }
 
+  /* CLIENTES */
+
   .logo-cloud {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  /* CONTACTO */
 
   .contact-grid {
     gap: 35px;
@@ -1140,11 +1218,15 @@ p {
     grid-column: auto;
   }
 
+  /* LLAMADO A LA ACCIÓN */
+
   .cta-band {
     padding: 38px 28px;
     align-items: flex-start;
     flex-direction: column;
   }
+
+  /* PIE DE PÁGINA */
 
   .footer-grid {
     grid-template-columns: 1fr 1fr;
@@ -1155,18 +1237,34 @@ p {
     grid-column: 1 / -1;
   }
 
+  /* TESTIMONIOS */
+
   .quote-card {
     padding: 30px;
   }
 
+  /* ENCABEZADOS */
+
   .page-hero {
     padding: 62px 0;
   }
+
 }
 
-/* CELULARES PEQUEÑOS */
+/* ================================== */
+/* 23. CELULARES PEQUEÑOS */
+/* ================================== */
 
 @media (max-width: 420px) {
+
+  .container {
+    width: calc(100% - 24px);
+  }
+
+  .section {
+    padding: 55px 0;
+  }
+
   .grid-4 {
     grid-template-columns: 1fr;
   }
@@ -1183,18 +1281,43 @@ p {
     font-size: 1.8rem;
   }
 
+  .hero-actions {
+    flex-direction: column;
+  }
+
   .hero-actions .btn {
     width: 100%;
+  }
+
+  .hero-image {
+    height: 270px;
+  }
+
+  .floating-card {
+    max-width: 190px;
+    padding: 14px;
   }
 
   .footer-grid {
     grid-template-columns: 1fr 1fr;
   }
+
+  .form-card {
+    padding: 18px;
+  }
+
+  .quote-card {
+    padding: 22px;
+  }
+
 }
 
-/* ACCESIBILIDAD: REDUCIR MOVIMIENTO */
+/* ================================== */
+/* 24. ACCESIBILIDAD */
+/* ================================== */
 
 @media (prefers-reduced-motion: reduce) {
+
   html {
     scroll-behavior: auto;
   }
@@ -1210,4 +1333,5 @@ p {
     opacity: 1;
     transform: none;
   }
+
 }
