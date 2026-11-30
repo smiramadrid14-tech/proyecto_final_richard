@@ -12,22 +12,51 @@
     <style>
         :root {
             --bg-oscuro: #0d1117;
+            --bg-header: rgba(13, 17, 23, 0.95);
             --bg-tarjeta: #161b22;
             --borde-sutil: #30363d;
             --acento: #10b981;
             --texto-blanco: #f0f6fc;
             --texto-gris: #8b949e;
+            --btn-bg: #ffffff;
+            --btn-text: #090d16;
+        }
+
+        body.light-mode {
+            --bg-oscuro: #f8fafc;
+            --bg-header: rgba(255, 255, 255, 0.95);
+            --bg-tarjeta: #ffffff;
+            --borde-sutil: #cbd5e1;
+            --acento: #059669;
+            --texto-blanco: #0f172a;
+            --texto-gris: #475569;
+            --btn-bg: #0f172a;
+            --btn-text: #ffffff;
         }
 
         body {
             background-color: var(--bg-oscuro) !important;
             color: var(--texto-blanco) !important;
             font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            transition: background-color 0.3s ease, color 0.3s ease;
         }
 
         header {
-            background-color: rgba(13, 17, 23, 0.95);
+            background-color: var(--bg-header);
             border-bottom: 1px solid var(--borde-sutil);
+            transition: background-color 0.3s ease;
+        }
+
+        .logo-link,
+        .titulo-principal,
+        .tarjeta-proyecto h3 {
+            color: var(--texto-blanco) !important;
+        }
+
+        .nav-link-custom,
+        .link-volver,
+        .tarjeta-proyecto p {
+            color: var(--texto-gris) !important;
         }
 
         .tarjeta-proyecto {
@@ -35,7 +64,7 @@
             border: 1px solid var(--borde-sutil) !important;
             border-radius: 12px;
             overflow: hidden;
-            transition: transform 0.25s ease, border-color 0.25s ease;
+            transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.3s ease;
         }
 
         .tarjeta-proyecto:hover {
@@ -54,7 +83,7 @@
         .tag-tech {
             font-size: 0.75rem;
             font-weight: 600;
-            color: #34d399;
+            color: var(--acento);
             background-color: rgba(16, 185, 129, 0.12);
             border: 1px solid rgba(16, 185, 129, 0.3);
             padding: 4px 10px;
@@ -62,14 +91,14 @@
         }
 
         .btn-blanco {
-            background-color: #ffffff !important;
-            color: #090d16 !important;
+            background-color: var(--btn-bg) !important;
+            color: var(--btn-text) !important;
             font-weight: 700 !important;
             border: none !important;
         }
 
         .btn-blanco:hover {
-            background-color: #e2e8f0 !important;
+            opacity: 0.85;
         }
     </style>
 </head>
@@ -79,17 +108,17 @@
     <!-- ENCABEZADO -->
     <header class="sticky-top py-3">
         <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3" style="max-width: 1120px;">
-            <a href="index.html" class="text-decoration-none text-white fw-bold fs-4">SM</a>
+            <a href="index.html" class="text-decoration-none fw-bold fs-4 logo-link">SM</a>
 
             <nav>
                 <ul class="list-unstyled d-flex align-items-center gap-4 mb-0">
-                    <li><a href="index.html#sobremi" class="text-decoration-none" style="color: #8b949e;">Sobre mí</a></li>
+                    <li><a href="index.html#sobremi" class="text-decoration-none nav-link-custom">Sobre mí</a></li>
                     <li><a href="proyectos.html" class="text-decoration-none fw-semibold" style="color: #10b981;">Proyectos</a></li>
-                    <li><a href="contacto.html" class="text-decoration-none" style="color: #8b949e;">Contacto</a></li>
+                    <li><a href="contacto.html" class="text-decoration-none nav-link-custom">Contacto</a></li>
                 </ul>
             </nav>
 
-            <a href="cv.pdf" download class="btn btn-blanco btn-sm px-3 py-2">Descargar CV</a>
+            <button id="btn-tema" class="btn btn-blanco btn-sm px-3 py-2">☀️ Modo Claro</button>
         </div>
     </header>
 
@@ -97,11 +126,11 @@
     <main class="container py-5" style="max-width: 1120px;">
 
         <div class="mb-5">
-            <a href="index.html" class="text-decoration-none d-inline-block mb-3" style="color: #8b949e;">
+            <a href="index.html" class="text-decoration-none d-inline-block mb-3 link-volver">
                 ← Volver al inicio
             </a>
 
-            <h1 class="display-5 fw-bold text-white">
+            <h1 class="display-5 fw-bold titulo-principal">
                 Mis <span style="color: #10b981;">6 Proyectos</span>
             </h1>
         </div>
@@ -114,14 +143,13 @@
                 <div class="card h-100 tarjeta-proyecto">
                     <img src="img/proyecto1.png" alt="Proyecto 1">
                     <div class="card-body d-flex flex-column p-4">
-                        <h3 class="h5 fw-bold text-white">Proyecto 1</h3>
-                        <p class="small flex-grow-1" style="color: #8b949e;">
+                        <h3 class="h5 fw-bold">Proyecto 1</h3>
+                        <p class="small flex-grow-1">
                             Pagína con un boton Dark Mode
                         </p>
                         <div class="d-flex flex-wrap gap-2 mb-3">
                             <span class="tag-tech">HTML</span>
                             <span class="tag-tech">CSS</span>
-                            
                         </div>
                         <a href="p1/index.html" class="btn btn-blanco w-100 py-2">
                             Ver proyecto
@@ -135,14 +163,13 @@
                 <div class="card h-100 tarjeta-proyecto">
                     <img src="img/proyecto2.png" alt="Proyecto 2">
                     <div class="card-body d-flex flex-column p-4">
-                        <h3 class="h5 fw-bold text-white">Proyecto 2</h3>
-                        <p class="small flex-grow-1" style="color: #8b949e;">
+                        <h3 class="h5 fw-bold">Proyecto 2</h3>
+                        <p class="small flex-grow-1">
                             Pagina creada mediante un wireframe
                         </p>
                         <div class="d-flex flex-wrap gap-2 mb-3">
                             <span class="tag-tech">HTML</span>
                             <span class="tag-tech">CSS</span>
-                         
                         </div>
                         <a href="p2/index.html" class="btn btn-blanco w-100 py-2">
                             Ver proyecto
@@ -156,14 +183,13 @@
                 <div class="card h-100 tarjeta-proyecto">
                     <img src="img/proyecto3.png" alt="Proyecto 3">
                     <div class="card-body d-flex flex-column p-4">
-                        <h3 class="h5 fw-bold text-white">Proyecto 3</h3>
-                        <p class="small flex-grow-1" style="color: #8b949e;">
+                        <h3 class="h5 fw-bold">Proyecto 3</h3>
+                        <p class="small flex-grow-1">
                             Organización de imagenes
                         </p>
                         <div class="d-flex flex-wrap gap-2 mb-3">
                             <span class="tag-tech">HTML</span>
                             <span class="tag-tech">CSS</span>
-                            
                         </div>
                         <a href="p3/index.html" class="btn btn-blanco w-100 py-2">
                             Ver proyecto
@@ -177,8 +203,8 @@
                 <div class="card h-100 tarjeta-proyecto">
                     <img src="img/proyecto4.png" alt="Proyecto 4">
                     <div class="card-body d-flex flex-column p-4">
-                        <h3 class="h5 fw-bold text-white">Proyecto 4</h3>
-                        <p class="small flex-grow-1" style="color: #8b949e;">
+                        <h3 class="h5 fw-bold">Proyecto 4</h3>
+                        <p class="small flex-grow-1">
                             Pagina desarrollada mediante un Prompt
                         </p>
                         <div class="d-flex flex-wrap gap-2 mb-3">
@@ -198,8 +224,8 @@
                 <div class="card h-100 tarjeta-proyecto">
                     <img src="img/proyecto5.png" alt="Proyecto 5">
                     <div class="card-body d-flex flex-column p-4">
-                        <h3 class="h5 fw-bold text-white">Proyecto 5</h3>
-                        <p class="small flex-grow-1" style="color: #8b949e;">
+                        <h3 class="h5 fw-bold">Proyecto 5</h3>
+                        <p class="small flex-grow-1">
                             Pagína con organización de contenedores
                         </p>
                         <div class="d-flex flex-wrap gap-2 mb-3">
@@ -218,8 +244,8 @@
                 <div class="card h-100 tarjeta-proyecto">
                     <img src="img/proyecto6.png" alt="Proyecto 6">
                     <div class="card-body d-flex flex-column p-4">
-                        <h3 class="h5 fw-bold text-white">Proyecto 6</h3>
-                        <p class="small flex-grow-1" style="color: #8b949e;">
+                        <h3 class="h5 fw-bold">Proyecto 6</h3>
+                        <p class="small flex-grow-1">
                             Pagína web mia
                         </p>
                         <div class="d-flex flex-wrap gap-2 mb-3">
@@ -236,6 +262,23 @@
         </div>
 
     </main>
+
+    <script>
+        const btnTema = document.getElementById('btn-tema');
+        const body = document.body;
+
+        if (localStorage.getItem('tema') === 'claro') {
+            body.classList.add('light-mode');
+            btnTema.textContent = '🌙 Modo Oscuro';
+        }
+
+        btnTema.addEventListener('click', () => {
+            body.classList.toggle('light-mode');
+            const esClaro = body.classList.contains('light-mode');
+            btnTema.textContent = esClaro ? '🌙 Modo Oscuro' : '☀️ Modo Claro';
+            localStorage.setItem('tema', esClaro ? 'claro' : 'oscuro');
+        });
+    </script>
 
 </body>
 </html>

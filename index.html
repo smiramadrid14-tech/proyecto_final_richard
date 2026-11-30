@@ -7,16 +7,54 @@
     <title>Portafolio - Santiago Mira Madrid</title>
 
     <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        /* Estilos para el botón de tema y soporte básico para modo claro */
+        .btn-tema {
+            background-color: #ffffff;
+            color: #090d16;
+            padding: 8px 14px;
+            border-radius: 6px;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        body.light-mode {
+            background-color: #f8fafc !important;
+            color: #0f172a !important;
+        }
+
+        body.light-mode header {
+            background-color: #ffffff !important;
+            border-bottom: 1px solid #cbd5e1 !important;
+        }
+
+        body.light-mode .logo,
+        body.light-mode .blanco,
+        body.light-mode h1,
+        body.light-mode h2,
+        body.light-mode h3 {
+            color: #0f172a !important;
+        }
+
+        body.light-mode .tarjeta {
+            background-color: #ffffff !important;
+            border: 1px solid #cbd5e1 !important;
+        }
+
+        body.light-mode .btn-tema {
+            background-color: #0f172a;
+            color: #ffffff;
+        }
+    </style>
 </head>
 
 <body>
-    
 
     <!-- ENCABEZADO Y NAVEGACIÓN -->
-
     <header>
         <div class="nav">
-
             <div class="logo">
                 SM
             </div>
@@ -28,24 +66,18 @@
                     <li><a href="contacto.html">Contacto</a></li>
                 </ul>
             </nav>
-           <a href="proyecto-final-2026.zip" download="proyecto-final-2026.zip" class="btn-cv">
-              Descargar CV
-            </a>
 
+            <button id="btn-tema" class="btn-tema">
+                ☀️ Modo Claro
+            </button>
         </div>
     </header>
 
-
     <!-- CONTENIDO PRINCIPAL -->
-
     <main>
-
         <!-- SECCIÓN SOBRE MÍ -->
-
         <section class="principal" id="sobremi">
-
             <div class="yo">
-
                 <h1>
                     <span class="blanco">Hola, soy</span><br>
                     <span class="negro">Santiago Mira Madrid</span>
@@ -64,7 +96,6 @@
                 </p>
 
                 <div class="botones">
-
                     <a href="#proyectos" id="bproyectos">
                         Ver proyectos
                     </a>
@@ -72,30 +103,20 @@
                     <a href="contacto.html" id="bcontacto">
                         Contactarme
                     </a>
-
                 </div>
-
             </div>
 
-
             <!-- FOTOGRAFÍA -->
-
             <div class="imagen">
-
                 <img
                     src="img/imagen1.png"
                     alt="Fotografía de Santiago Mira Madrid"
                 >
-
             </div>
-
         </section>
 
-
         <!-- SECCIÓN PROYECTOS DESTACADOS -->
-
         <section class="proyectos" id="proyectos">
-
             <h2 class="titulo-proyectos">
                 Proyectos destacados
             </h2>
@@ -104,98 +125,60 @@
                 Estos son algunos de los proyectos que he desarrollado durante mi proceso de aprendizaje.
             </p>
 
-
             <!-- CONTENEDOR DE PROYECTOS -->
-
             <div class="contenedor-p">
-
-
                 <!-- PROYECTO 1 -->
-
                 <div class="tarjeta">
-
                     <img src="img/proyecto1.png" alt="Proyecto 1" loading="lazy">
-
                     <div class="card-body">
-
                         <h3>Proyecto 1</h3>
-
-                        <p>
-                            Pagína con boton Dark Mode
-                        </p>
-
-                        <div class="tecnologias">
-                            HTML - CSS
-                        </div>
-
-                        <a href="p1/index.html" class="btn-proyecto">
-                            Ver proyecto
-                        </a>
-
+                        <p>Pagína con boton Dark Mode</p>
+                        <div class="tecnologias">HTML - CSS</div>
+                        <a href="p1/index.html" class="btn-proyecto">Ver proyecto</a>
                     </div>
-
                 </div>
-
 
                 <!-- PROYECTO 2 -->
-
                 <div class="tarjeta">
-
                     <img src="img/proyecto2.png" alt="Proyecto 2" loading="lazy">
-
                     <div class="card-body">
-
                         <h3>Proyecto 2</h3>
-
-                        <p>
-                            Pagina creada mediante un wireframe
-                        </p>
-
-                        <div class="tecnologias">
-                            HTML - CSS
-                        </div>
-
-                        <a href="p2/index.html" class="btn-proyecto">
-                            Ver proyecto
-                        </a>
-
+                        <p>Pagina creada mediante un wireframe</p>
+                        <div class="tecnologias">HTML - CSS</div>
+                        <a href="p2/index.html" class="btn-proyecto">Ver proyecto</a>
                     </div>
-
                 </div>
-
 
                 <!-- PROYECTO 3 -->
-
                 <div class="tarjeta">
-
                     <img src="img/proyecto3.png" alt="Proyecto 3" loading="lazy">
-
                     <div class="card-body">
-
                         <h3>Proyecto 3</h3>
-
-                        <p>
-                            Organización de imagenes
-                        </p>
-
-                        <div class="tecnologias">
-                            HTML - CSS 
-                        </div>
-
-                        <a href="p3/index.html" class="btn-proyecto">
-                            Ver proyecto
-                        </a>
-
+                        <p>Organización de imagenes</p>
+                        <div class="tecnologias">HTML - CSS</div>
+                        <a href="p3/index.html" class="btn-proyecto">Ver proyecto</a>
                     </div>
-
                 </div>
-
-
             </div>
-
         </section>
-
     </main>
+
+    <script>
+        const btnTema = document.getElementById('btn-tema');
+        const body = document.body;
+
+        if (localStorage.getItem('tema') === 'claro') {
+            body.classList.add('light-mode');
+            btnTema.textContent = '🌙 Modo Oscuro';
+        }
+
+        btnTema.addEventListener('click', () => {
+            body.classList.toggle('light-mode');
+            const esClaro = body.classList.contains('light-mode');
+            btnTema.textContent = esClaro ? '🌙 Modo Oscuro' : '☀️ Modo Claro';
+            localStorage.setItem('tema', esClaro ? 'claro' : 'oscuro');
+        });
+    </script>
 
 </body>
 </html>
