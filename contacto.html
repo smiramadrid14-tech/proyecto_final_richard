@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es-CO">
 
@@ -205,37 +206,41 @@
     <main>
         <div class="formulario">
             <h1>Contácta<span>me</span></h1>
+
             <p class="descripcion">
                 ¿Tienes alguna pregunta o propuesta? Escríbeme.
             </p>
 
-            <form action="https://formsubmit.co/smiramadrid14@gmail.com" method="POST">
+            <form id="formulario-contacto">
+
                 <div class="mb-3">
                     <label class="form-label">Nombre</label>
-                    <input type="text" name="nombre" class="form-control" placeholder="Escribe tu nombre" required>
+                    <input type="text" name="nombre" class="form-control"
+                        placeholder="Escribe tu nombre" required>
                 </div>
 
                 <div class="mb-3">
                     <label class="form-label">Correo electrónico</label>
-                    <input type="email" name="email" class="form-control" placeholder="ejemplo@correo.com" required>
+                    <input type="email" name="email" class="form-control"
+                        placeholder="ejemplo@correo.com" required>
                 </div>
 
                 <div class="mb-3">
                     <label class="form-label">Asunto</label>
-                    <input type="text" name="asunto" class="form-control" placeholder="Asunto del mensaje" required>
+                    <input type="text" name="asunto" class="form-control"
+                        placeholder="Asunto del mensaje" required>
                 </div>
 
                 <div class="mb-3">
                     <label class="form-label">Mensaje</label>
-                    <textarea name="mensaje" class="form-control" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+                    <textarea name="mensaje" class="form-control" rows="5"
+                        placeholder="Escribe tu mensaje..." required></textarea>
                 </div>
 
-                <input type="hidden" name="_captcha" value="false">
-                <input type="hidden" name="_subject" value="Nuevo mensaje desde mi portafolio">
-
-                <button type="submit" class="btn-enviar">
+                <button type="button" class="btn-enviar">
                     Enviar mensaje
                 </button>
+
             </form>
         </div>
     </main>
@@ -256,8 +261,11 @@
 
         btnTema.addEventListener('click', () => {
             body.classList.toggle('light-mode');
+
             const esClaro = body.classList.contains('light-mode');
+
             btnTema.textContent = esClaro ? 'Modo Oscuro' : 'Modo Claro';
+
             localStorage.setItem('tema', esClaro ? 'claro' : 'oscuro');
         });
     </script>
