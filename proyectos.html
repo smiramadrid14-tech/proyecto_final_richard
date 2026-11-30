@@ -269,13 +269,13 @@
 
         if (localStorage.getItem('tema') === 'claro') {
             body.classList.add('light-mode');
-            btnTema.textContent = '🌙 Modo Oscuro';
+            btnTema.textContent = 'Modo Oscuro';
         }
 
         btnTema.addEventListener('click', () => {
             body.classList.toggle('light-mode');
             const esClaro = body.classList.contains('light-mode');
-            btnTema.textContent = esClaro ? '🌙 Modo Oscuro' : '☀️ Modo Claro';
+            btnTema.textContent = esClaro ? 'Modo Oscuro' : 'Modo Claro';
             localStorage.setItem('tema', esClaro ? 'claro' : 'oscuro');
         });
     </script>
